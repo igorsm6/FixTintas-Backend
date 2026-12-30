@@ -229,7 +229,7 @@ builder.Services.AddScoped<FornecedorNegocio>();
 
 O `AddDbContext` não se repete: o mesmo `AppDbContext` serve a todas as
 entidades. O que muda nele é ganhar o `DbSet<Fornecedor>` (e, depois, uma
-migration nova: veja o README).
+migration nova: veja o MANUAL.md).
 
 ## 7. Os erros que você vai ver
 
